@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сравнение погоды для катания на лыжах</title>
+    <script src="script.js" defer></script>
+    <style>
+        .best-day { color: green; }
+    </style>
+</head>
+<body>
+    <p id="clock"></p>
+    <h1>Выбор лучшего дня и города для катания на лыжах</h1>
+
+    <div>
+        <input type="text" id="search1" placeholder="Первый город">
+        <input type="text" id="search2" placeholder="Второй город">
+        <input type="text" id="search3" placeholder="Третий город">
+        <button id="compareBtn">Сравнить города</button>
+    </div>
+
+    <p id="message"></p>
+
+    <p id="recommendation" hidden></p>
+
+    <table id="resultTable" border="1" hidden>
+        <thead>
+            <tr>
+                <th>Дата</th>
+                <th>Город</th>
+                <th>Макс. темп.</th>
+                <th>Снегопад</th>
+                <th>Порывы ветра</th>
+                <th>Итоговый балл</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+</body>
+</html>
